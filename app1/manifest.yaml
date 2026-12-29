@@ -18,8 +18,8 @@ spec:
         purpose: ingress-demo
     spec:
       containers:
-      - name: nginx
-        image: nginx:1.26
+      - name: app-1
+        image: sreenivasa416/app1:1.0.0
         ports:
         - containerPort: 80
 ---
